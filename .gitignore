@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+*.pyc
+data/*
+!data/README.md
+models/*
+!models/.gitkeep
+logs/*
+!logs/.gitkeep

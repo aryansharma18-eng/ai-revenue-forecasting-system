@@ -1,0 +1,1 @@
+Place authorized course training JSON files here. Keep any later production evaluation files separate. Do not publish raw data unless redistribution is permitted. Record the source and the reproducible acquisition steps in your own README.

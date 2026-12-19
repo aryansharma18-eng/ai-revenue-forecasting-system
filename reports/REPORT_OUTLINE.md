@@ -1,0 +1,11 @@
+# Learner report outline
+- Business objective and hypotheses
+- Data source, schema and cleaning decisions
+- EDA figures and evidence
+- Feature definition and target
+- Chronological model evaluation approach
+- Actual baseline and candidate model scores
+- Selection rationale and limitations
+- API behavior, tests and Docker verification
+- Production monitoring and actual vs forecast visualization
+- Conclusions and recommendations
